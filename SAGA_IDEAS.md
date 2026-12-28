@@ -107,3 +107,15 @@ Default branch `main` at [`4af49ccc0285`](https://github.com/hrabanazviking/cool
 
 1. In mimir-vordr-v2-proposal.md §3.2, add example claim fixtures mapping each declared truth type to evidence requirements, including an explicit unsupported status for a missing source; validate fictional factual, interpretive and speculative claims.
 2. In mimir-vordr-v2-proposal.md §3.3, describe a repair diff record linking changed claim IDs to their original evidence and preserving unchanged evidence bindings; review a toy answer with one supported claim and one unsupported claim.
+
+## 2026-12-28
+
+Default branch `main` at [`6b1b47e1bc19`](https://github.com/hrabanazviking/coolvikingstuff/tree/6b1b47e1bc1970d7addcaf9e14cc9614c0cd5cc6); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code technical notes: mimir-vordr-v2-proposal.md and WORLD_MODELING_SKILL.md.
+
+1. In mimir-vordr-v2-proposal.md §6.3 Evidence Bundler, specify whether overlapping extracts from a single source count as one evidence source when assessing corroboration; demonstrate with two copied excerpts and two independent fictional references.
+2. In mimir-vordr-v2-proposal.md §8 Trigger Logic, define a distinct reason when the verification budget ends before a claim can be assessed, so a non-trigger differs from a failed verification trigger; evaluate a bounded toy schedule.
+3. In WORLD_MODELING_SKILL.md Persistence Discipline, specify an explicit snapshot consistency boundary between event cursor and persisted state, then show an illustrative crash before snapshot commit and an idempotent replay from the previous verified cursor.
+
+Limitations: Static source review only; no tests run or repository changes.
