@@ -119,3 +119,14 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code tech
 3. In WORLD_MODELING_SKILL.md Persistence Discipline, specify an explicit snapshot consistency boundary between event cursor and persisted state, then show an illustrative crash before snapshot commit and an idempotent replay from the previous verified cursor.
 
 Limitations: Static source review only; no tests run or repository changes.
+
+## 2026-12-29
+
+Default branch `main` at [`a1423c2e8cf7`](https://github.com/hrabanazviking/coolvikingstuff/tree/a1423c2e8cf71f399b3d8a9d60031b1552902772); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code design notes: WORLD_MODELING_SKILL.md, mimir-vordr-v2-proposal.md..
+
+1. In WORLD_MODELING_SKILL.md Time Modeling Discipline, distinguish simulation-time advancement from wall-clock scheduling delays using an example paused world; check two equal world snapshots visited at different wall times.
+2. In mimir-vordr-v2-proposal.md §10 Source Hierarchy Rules, require each hierarchy choice to name its decision scope and fallback evidence rather than relying on absolute source rank; review a fictional local record and a newer general source.
+
+Limitations: Static source review only; no tests run or repository changes.
