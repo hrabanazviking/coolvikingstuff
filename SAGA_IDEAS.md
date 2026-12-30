@@ -130,3 +130,20 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code desi
 2. In mimir-vordr-v2-proposal.md §10 Source Hierarchy Rules, require each hierarchy choice to name its decision scope and fallback evidence rather than relying on absolute source rank; review a fictional local record and a newer general source.
 
 Limitations: Static source review only; no tests run or repository changes.
+
+
+## 2026-12-30
+
+Default branch `main` at [`f82af21972e4`](https://github.com/hrabanazviking/coolvikingstuff/tree/f82af21972e46371e2a95854edd41565b77fc246); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code WORLD_MODELING_SKILL.md; cumulative ledger
+
+1. **WORLD_MODELING_SKILL.md Derived State Should Be Derived** — Add a worked example of derived cache invalidation triggered by one changed source field without touching unrelated derived fields
+   - Payoff: Makes dependency ownership practically clear
+   - Check: Compare fictional state changes and expected derived values.
+2. **WORLD_MODELING_SKILL.md Event History Should Matter** — Add example of replay after a historically valid event becomes obsolete under a new rule version
+   - Payoff: Makes historical reconstruction distinct from applying new rule semantics retroactively
+   - Check: Compare replay under recorded versus current policies.
+
+Coverage note: Static source review only; no executions or writes. Fewer than ten distinct new proposals supported by this sample; not exhaustive.
+
