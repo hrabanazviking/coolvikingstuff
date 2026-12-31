@@ -147,3 +147,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code WORL
 
 Coverage note: Static source review only; no executions or writes. Fewer than ten distinct new proposals supported by this sample; not exhaustive.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`c688eaf6609a`](https://github.com/hrabanazviking/coolvikingstuff/tree/c688eaf6609a1e0abbab7d9e82bff3383c2da240); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **WORLD_MODELING_SKILL.md Testing Standards** — Describe test evidence categories for synthetic state versus observed live behavior
+   - Payoff: Prevents treating a simulated trajectory as live world proof
+   - Check: Check two example reports with differing evidence.
+2. **WORLD_MODELING_SKILL.md Persistence Discipline** — Define a world-state compatibility check when loading a snapshot from a different world identity
+   - Payoff: Preserves separation of histories
+   - Check: Simulate same schema but different world IDs.
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
