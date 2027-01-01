@@ -163,3 +163,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Simulate same schema but different world IDs.
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`c0def4566d95`](https://github.com/hrabanazviking/coolvikingstuff/tree/c0def4566d95ed642ad868d70c963b4d61da8986); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **WORLD_MODELING_SKILL.md Entities Need Stable Identity** — Retired identity contract: Describe entity retirement as distinct from ID reuse and later entity restoration
+   - Payoff: Avoids old event references moving to replacement entities
+   - Check: Toy event history with retirement and same-display-name replacement..
+2. **WORLD_MODELING_SKILL.md Time Modeling Discipline** — Simulated time rewind semantics: Document whether rollback creates a new timeline or rewrites derived projection and how event IDs are scoped
+   - Payoff: Makes testing rewind distinct from live time progression
+   - Check: Toy timeline branching from same checkpoint..
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
